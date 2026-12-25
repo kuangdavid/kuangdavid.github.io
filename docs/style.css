@@ -68,7 +68,7 @@ h3{font-size:clamp(1.55rem,2.15vw,2.3rem);line-height:1.18;letter-spacing:-.04em
 .timeline-grid{display:grid;grid-template-columns:1.05fr 1.04fr 1.04fr .87fr}
 .employer-btn{display:flex;flex-direction:column;align-items:start;width:100%;height:100%;position:relative}
 .wordmark{height:42px;color:#101522;white-space:nowrap;transition:transform .24s;line-height:1}
-.bloomberg{font-family:Arial,Helvetica,sans-serif;color:#0a0a0b;font-weight:900;font-size:clamp(1.65rem,2.14vw,2.4rem);letter-spacing:-.057em;-webkit-text-stroke:.04em}
+.kg{font-family:Arial,Helvetica,sans-serif;color:#0a0a0b;font-weight:900;font-size:clamp(1.65rem,2.14vw,2.4rem);letter-spacing:-.057em;-webkit-text-stroke:.04em}
 .lseg{font-size:clamp(1.9rem,2.48vw,2.8rem);font-weight:700;color:#062464;letter-spacing:.013em}
 .ubs{font-family:"Times New Roman",serif;color:#df101b;font-size:clamp(2.1rem,2.6vw,2.98rem);letter-spacing:-.045em;font-weight:400}
 .keys{width:clamp(32px,2.9vw,54px);height:100%;margin-right:.3em;color:#141516}
@@ -223,7 +223,7 @@ h2{font-size:1.94rem}
 .employer-btn{padding:22px 0 23px;display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:6px 14px}
 .timeline{display:none}
 .wordmark{height:33px}
-.bloomberg{font-size:1.46rem}
+.kg{font-size:1.46rem}
 .lseg{font-size:1.64rem}
 .ubs{font-size:1.87rem}
 .db{font-size:1.065rem}
