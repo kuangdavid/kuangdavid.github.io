@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>David Kuang | 資料與 AI 治理・倫敦</title>
+  <meta name="description" content="David Kuang 現居倫敦，帶領 Bloomberg 知識圖譜團隊。認識他的資料與 AI 治理經歷，以及 DK in London 的文章。">
+  <link rel="canonical" href="https://kuangdavid.github.io/zh/">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src 'none'">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="alternate" hreflang="en" href="https://kuangdavid.github.io/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://kuangdavid.github.io/zh/">
+  <link rel="icon" href="/dk.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/ttf" href="/fonts/DMSans_700Bold.ttf" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/site.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" class="symbols">
+<symbol id="pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></g></symbol>
+<symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M3.5 1h17A2.5 2.5 0 0 1 23 3.5v17a2.5 2.5 0 0 1-2.5 2.5h-17A2.5 2.5 0 0 1 1 20.5v-17A2.5 2.5 0 0 1 3.5 1Zm1.1 8h3.1v10.5H4.6zM6.2 4a1.86 1.86 0 1 0 0 3.72A1.86 1.86 0 1 0 6.2 4ZM10 9h3v1.5a3.55 3.55 0 0 1 3.26-1.78c3.08 0 3.81 2 3.81 4.8v5.98h-3.25v-5.32c0-1.52-.17-2.64-1.7-2.64-1.7 0-1.9 1.38-1.9 2.86v5.1H10Z"/></symbol>
+<symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5a11.8 11.8 0 0 0-3.73 23c.59.11.81-.26.81-.57v-2.21c-3.29.71-3.98-1.4-3.98-1.4-.53-1.37-1.31-1.73-1.31-1.73-1.07-.73.08-.72.08-.72 1.19.09 1.81 1.22 1.81 1.22 1.05 1.8 2.76 1.28 3.43.98.11-.76.41-1.28.75-1.57-2.62-.3-5.38-1.31-5.38-5.83 0-1.29.46-2.34 1.22-3.17-.12-.3-.53-1.5.12-3.12 0 0 1-.32 3.25 1.21a11.34 11.34 0 0 1 5.92 0c2.25-1.53 3.24-1.21 3.24-1.21.65 1.62.24 2.82.12 3.12.76.83 1.22 1.88 1.22 3.17 0 4.53-2.76 5.53-5.39 5.82.42.37.8 1.09.8 2.19v3.25c0 .31.21.69.82.57A11.8 11.8 0 0 0 12 .5Z"/></symbol>
+<symbol id="threads" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.05" stroke-linecap="round" d="M20.2 8C19.16 3.7 16.3 1.6 12 1.6 5.9 1.6 3 5.65 3 12c0 6.42 2.85 10.4 9 10.4 4.8 0 8.45-2.73 8.45-6.45 0-3.4-3.64-5.15-7.65-5.15-3.26 0-4.84 1.38-4.84 3.21 0 1.74 1.58 3.07 3.62 3.07 3.08 0 4.36-2.38 4.36-5.71 0-3.37-1.14-5.08-3.96-5.08-1.65 0-2.79.56-3.52 1.67"/></symbol>
+<symbol id="substack" viewBox="0 0 24 24"><path fill="currentColor" d="M2 1h20v2.8H2zm0 5.1h20v2.8H2zm0 5.1h20v12L12 17.7 2 23.2z"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8" d="M12 4v16M4 12h16"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8" d="m5 5 14 14M19 5 5 19"/></symbol>
+<symbol id="menu-icon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M2 8h20M2 16h20"/></symbol>
+</svg>
+
+<a class="skip" href="#about">跳到主要內容</a>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#about" aria-label="David Kuang · 首頁"><img src="/dk.svg" width="65" height="31" alt="DK."></a>
+    <nav id="menu" aria-label="網站導覽">
+      <a href="#about" aria-current="location">關於我</a>
+      <a href="#experience">職涯經歷</a>
+      <a href="#expertise">專業領域</a>
+      <a href="#writing">文章</a>
+    </nav>
+    <div class="tools">
+      <div class="languages" role="group" aria-label="語言">
+        <a href="/" lang="en" hreflang="en" aria-label="English" aria-current="false">EN</a>
+        <span aria-hidden="true">/</span>
+        <a href="/zh/" lang="zh-Hant" hreflang="zh-Hant" aria-label="繁體中文" aria-current="page">繁中</a>
+      </div>
+      <button class="pill black" data-show="contact" aria-haspopup="dialog">聯絡我</button>
+      <button id="hamburger" aria-controls="menu" aria-expanded="false" aria-label="導覽選單"><svg class="i" aria-hidden="true"><use href="#menu-icon"/></svg><svg class="i" aria-hidden="true"><use href="#close"/></svg></button>
+    </div>
+  </div>
+</header>
+<main>
+  <section id="about" aria-labelledby="me">
+    <div class="wrap hero">
+      <div class="intro">
+        <div class="location"><svg class="i" aria-hidden="true"><use href="#pin"/></svg> <span>英國倫敦</span><span class="dash"></span><time id="clock"></time></div>
+        <h1 id="me">David Kuang<span>.</span></h1>
+        <p class="role">資料與 AI 治理主管</p>
+        <p class="bio">我在 <strong>Bloomberg</strong> 帶領知識圖譜團隊，串起金融資料背後的關係，讓人和 AI 都能讀懂數字的意義。</p>
+        <div class="actions">
+          <a class="pill primary" href="#experience">查看職涯經歷</a>
+          <div class="socials"><a class="social icon-link" href="https://uk.linkedin.com/in/kuangdavid1" aria-label="LinkedIn · David Kuang" title="LinkedIn · David Kuang" rel="me noopener noreferrer" target="_blank"><svg class="i" aria-hidden="true"><use href="#linkedin"/></svg></a><a class="social icon-link" href="https://github.com/kuangdavid" aria-label="GitHub · @kuangdavid" title="GitHub · @kuangdavid" rel="me noopener noreferrer" target="_blank"><svg class="i" aria-hidden="true"><use href="#github"/></svg></a><a class="social icon-link" href="https://www.threads.com/@iamdk.explore" aria-label="Threads · @iamdk.explore" title="Threads · @iamdk.explore" rel="me noopener noreferrer" target="_blank"><svg class="i" aria-hidden="true"><use href="#threads"/></svg></a><a class="social icon-link" href="https://iamdkexplore.substack.com/" aria-label="Substack · DK in London" title="Substack · DK in London" rel="me noopener noreferrer" target="_blank"><svg class="i" aria-hidden="true"><use href="#substack"/></svg></a></div>
+        </div>
+      </div>
+      <div class="sky">
+        <img src="/london.webp" width="1536" height="1024" alt="藍色墨線描繪倫敦塔橋與金融城，天空中的節點彼此相連。" fetchpriority="high">
+        <svg viewBox="0 0 1536 1024" aria-hidden="true" class="pulses">
+          <circle cx="263" cy="87" r="12"/><circle cx="651" cy="174" r="14"/><circle cx="1176" cy="50" r="15"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+  <section id="experience" class="panel" aria-labelledby="experience-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="experience-title">職涯經歷</h2>
+        <button class="text-link" data-show="bio" aria-haspopup="dialog">完整簡介 <svg class="i" aria-hidden="true"><use href="#plus"/></svg></button>
+      </div>
+      <div class="timeline-grid"><article class="employer">
+      <button class="employer-btn" data-show="career-0" aria-haspopup="dialog">
+        <span class="wordmark"><span class="bloomberg">Bloomberg</span></span>
+        <span class="timeline"></span>
+        <span class="years">2025 年至今</span>
+        <span class="job">知識圖譜團隊主管</span>
+        <span class="more"><svg class="i" aria-hidden="true"><use href="#plus"/></svg></span>
+      </button>
+      <dialog id="career-0" aria-labelledby="heading-0">
+        <div class="dialog-in">
+          <button class="close" aria-label="關閉" data-close><svg class="i" aria-hidden="true"><use href="#close"/></svg></button>
+          <div class="eyeline">2025 年 9 月至今</div>
+          <h2 id="heading-0">Bloomberg</h2>
+          <h3>知識圖譜團隊主管</h3>
+          <p>我在倫敦帶領 Bloomberg 的知識圖譜團隊。我們和不同領域的專家一起釐清金融概念、資料欄位，以及兩者之間的關係。</p>
+      <p>舉例來說，當有人問「這檔債券是誰發行的？」，答案必須分清楚發行債券的法人和它的母公司。我的工作，就是讓使用者和 AI 都能掌握這些差異。</p>
+        </div>
+      </dialog>
+    </article><article class="employer">
+      <button class="employer-btn" data-show="career-1" aria-haspopup="dialog">
+        <span class="wordmark"><span class="lseg">LSEG</span></span>
+        <span class="timeline"></span>
+        <span class="years">2023 – 2025</span>
+        <span class="job">資料治理與工具開發主管</span>
+        <span class="more"><svg class="i" aria-hidden="true"><use href="#plus"/></svg></span>
+      </button>
+      <dialog id="career-1" aria-labelledby="heading-1">
+        <div class="dialog-in">
+          <button class="close" aria-label="關閉" data-close><svg class="i" aria-hidden="true"><use href="#close"/></svg></button>
+          <div class="eyeline">2023 年 5 月至 2025 年 8 月</div>
+          <h2 id="heading-1">London Stock Exchange Group</h2>
+          <h3>資料治理與工具開發主管</h3>
+          <p>在倫敦證券交易所集團，我帶領團隊規劃集團的資料策略，依照業務領域整理資料，並建立跨部門共用的業務詞彙表。</p>
+      <p>我也與各事業部一起處理資料品質與來源追溯的問題。當兩份報表的數字對不上時，我們能不能一路追到原始資料，找到能釐清差異的人？</p>
+        </div>
+      </dialog>
+    </article><article class="employer">
+      <button class="employer-btn" data-show="career-2" aria-haspopup="dialog">
+        <span class="wordmark"><svg class="keys" aria-hidden="true" viewBox="0 0 46 46">
+        <defs><g id="key" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round"><path d="M21.5 13V44h3V13M21 34h-5v3h2v2h-2v3h5M19.5 13h7M19.5 16h7M20 30h6"/><path d="M21 12.8c-7 1.1-6.4-7.7-.8-6.4C17 .1 29 .1 25.8 6.4c5.6-1.3 6.2 7.5-.8 6.4L23 10Z"/></g></defs>
+        <use href="#key" transform="rotate(60 23 23)"/><use href="#key" transform="rotate(-60 23 23)"/><use href="#key"/></svg><span class="ubs">UBS</span></span>
+        <span class="timeline"></span>
+        <span class="years">2020 – 2023</span>
+        <span class="job">投資銀行資料管理與創新</span>
+        <span class="more"><svg class="i" aria-hidden="true"><use href="#plus"/></svg></span>
+      </button>
+      <dialog id="career-2" aria-labelledby="heading-2">
+        <div class="dialog-in">
+          <button class="close" aria-label="關閉" data-close><svg class="i" aria-hidden="true"><use href="#close"/></svg></button>
+          <div class="eyeline">2020 年 11 月至 2023 年 5 月</div>
+          <h2 id="heading-2">UBS</h2>
+          <h3>投資銀行資料管理與創新</h3>
+          <p>在瑞銀投資銀行的資料長辦公室與創新實驗室，我開發了一套工具，讓應用系統負責人確認每一類資料應該以哪個系統為準。</p>
+      <p>我也追蹤資料從來源系統到報表的流向，並運用 Python、SQL 和圖形資料庫，把原本需要人工核對的步驟自動化。</p>
+        </div>
+      </dialog>
+    </article><article class="employer">
+      <button class="employer-btn" data-show="career-3" aria-haspopup="dialog">
+        <span class="wordmark"><span class="db">Deutsche Bank</span><span class="db-sign" aria-hidden="true"></span></span>
+        <span class="timeline"></span>
+        <span class="years">2011 – 2018</span>
+        <span class="job">財務、資金管理與風險</span>
+        <span class="more"><svg class="i" aria-hidden="true"><use href="#plus"/></svg></span>
+      </button>
+      <dialog id="career-3" aria-labelledby="heading-3">
+        <div class="dialog-in">
+          <button class="close" aria-label="關閉" data-close><svg class="i" aria-hidden="true"><use href="#close"/></svg></button>
+          <div class="eyeline">2011 年 2 月至 2018 年 6 月</div>
+          <h2 id="heading-3">Deutsche Bank</h2>
+          <h3>財務、資金管理與風險</h3>
+          <p>在德意志銀行，我從財務報表分析做起，後來逐步轉向軟體開發與業務分析，參與設計和開發供全球財務團隊核對資產負債表的系統。</p>
+      <p>之後我投入資金管理與流動性風險的工作。兩個系統對同一個數字的定義只要差一點，報表傳達的意思就可能完全不同。</p>
+        </div>
+      </dialog>
+    </article></div>
+    </div>
+  </section>
+  <section id="expertise" class="panel" aria-labelledby="expertise-title">
+    <div class="wrap demo-layout">
+      <div class="demo-copy">
+        <p class="eyeline">知識圖譜</p>
+        <h2 id="expertise-title">誰發行了這檔債券？</h2>
+        <p>發行債券的公司和它的母公司，名稱可能很像。知識圖譜把兩者的關係標示清楚，讓 AI 分辨誰發行了債券、誰持有這家公司。</p>
+        <p class="hint">點選圖中的節點，看看每一層關係能回答什麼問題。範例使用虛構資料。</p>
+      </div>
+      <div class="demo-interactive">
+  <div class="graph">
+    <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M50 16L50 50L19 83M50 50L81 83"/></svg>
+    <button class="node" data-node="parent" aria-pressed="false">母公司</button>
+    <button class="node" data-node="issuer" aria-pressed="true">發行公司</button>
+    <button class="node" data-node="bond" aria-pressed="false">債券</button>
+    <button class="node" data-node="country" aria-pressed="false">註冊地</button>
+  </div>
+  <div class="facts" aria-live="polite">
+    <div id="parent" hidden><h3>Harbour Group</h3><p>Harbour Group 是發行公司的母公司。從這層關係可以看出債券所屬的企業集團，至於母公司是否擔保這筆債務，還需要另外確認。</p></div>
+    <div id="issuer"><h3>Harbour Rail Ltd</h3><p>債券的發行人是 Harbour Rail Ltd。這家公司隸屬於 Harbour Group，註冊地在英國。每一條連線都回答一個不同的問題。</p></div>
+    <div id="bond" hidden><h3>Harbour Rail 2031 年到期債券</h3><p>這檔債券在 2031 年到期，發行人是 Harbour Rail Ltd。同一家公司也能發行其他到期日不同的債券。</p></div>
+    <div id="country" hidden><h3>英國</h3><p>英國是 Harbour Rail Ltd 的註冊地。這項資訊描述的是公司，光看這層關係，還無法知道債券以哪種貨幣支付利息。</p></div>
+  </div>
+      </div>
+    </div>
+  </section>
+  <section id="writing" class="panel" aria-labelledby="writing-title">
+    <div class="wrap writing-inner">
+      <div>
+        <p class="eyeline">文章</p>
+        <h2 id="writing-title">DK in London</h2>
+        <p class="lead">我用繁體中文寫倫敦日常、金融圈裡帶團隊的故事，還有 AI 如何改變我們的工作。</p>
+        <p>英國同事說「That’s interesting」時，到底是覺得有趣，還是有話沒說完？這些小觀察我放在 Threads，值得慢慢聊的題目，就在 Substack 寫成長文。</p>
+        <div class="channels"><a class="social button" href="https://www.threads.com/@iamdk.explore" aria-label="Threads · @iamdk.explore" title="Threads · @iamdk.explore" rel="me noopener noreferrer" target="_blank"><svg class="i" aria-hidden="true"><use href="#threads"/></svg>Threads</a><a class="social button" href="https://iamdkexplore.substack.com/" aria-label="Substack · DK in London" title="Substack · DK in London" rel="me noopener noreferrer" target="_blank"><svg class="i" aria-hidden="true"><use href="#substack"/></svg>Substack</a></div>
+      </div>
+      <img src="/writing.webp" width="1536" height="1024" alt="從倫敦咖啡館的筆記本望向窗外的雙層巴士與大笨鐘。" loading="lazy">
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-main"><a class="logo" href="#about" aria-label="回到頁首"><img src="/dk.svg" alt="DK." width="56" height="26"></a><p>© 2026 David Kuang</p><div class="socials"><a class="social icon-link" href="https://uk.linkedin.com/in/kuangdavid1" aria-label="LinkedIn · David Kuang" title="LinkedIn · David Kuang" rel="me noopener noreferrer" target="_blank"><svg class="i" aria-hidden="true"><use href="#linkedin"/></svg></a><a class="social icon-link" href="https://github.com/kuangdavid" aria-label="GitHub · @kuangdavid" title="GitHub · @kuangdavid" rel="me noopener noreferrer" target="_blank"><svg class="i" aria-hidden="true"><use href="#github"/></svg></a><a class="social icon-link" href="https://www.threads.com/@iamdk.explore" aria-label="Threads · @iamdk.explore" title="Threads · @iamdk.explore" rel="me noopener noreferrer" target="_blank"><svg class="i" aria-hidden="true"><use href="#threads"/></svg></a><a class="social icon-link" href="https://iamdkexplore.substack.com/" aria-label="Substack · DK in London" title="Substack · DK in London" rel="me noopener noreferrer" target="_blank"><svg class="i" aria-hidden="true"><use href="#substack"/></svg></a></div></div>
+    <p class="disclaimer">本站內容與作品僅代表個人觀點。</p>
+  </div>
+</footer>
+<dialog id="bio" aria-labelledby="bio-title"><div class="dialog-in">
+  <button class="close" aria-label="關閉" data-close><svg class="i" aria-hidden="true"><use href="#close"/></svg></button>
+  <p class="eyeline">關於我</p>
+  <h2 id="bio-title">Te-Wei (David) Kuang</h2>
+  <p>David 來自台灣，現居倫敦，在 Bloomberg 帶領知識圖譜團隊。他在金融資料領域累積逾 15 年經驗，從開發產出報表的系統，到協助團隊理解數據、做出決策。</p>
+  <p>當兩個團隊用同一個詞，指的真的是同一件事嗎？從寫程式開始，這個問題就一直跟著他。在 LSEG、瑞銀和德意志銀行的經歷，也讓他從不同角度思考資料定義、品質與責任歸屬。</p>
+  <p>David 擁有英國伯明罕大學國際企業管理碩士學位，並以「DK in London」分享繁體中文文章。</p>
+  <div class="channels"><a class="social button" href="https://uk.linkedin.com/in/kuangdavid1" aria-label="LinkedIn · David Kuang" title="LinkedIn · David Kuang" rel="me noopener noreferrer" target="_blank"><svg class="i" aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a><a class="social button" href="https://github.com/kuangdavid" aria-label="GitHub · @kuangdavid" title="GitHub · @kuangdavid" rel="me noopener noreferrer" target="_blank"><svg class="i" aria-hidden="true"><use href="#github"/></svg>GitHub</a></div>
+</div></dialog>
+<dialog id="contact" aria-labelledby="contact-title"><div class="dialog-in">
+  <button class="close" aria-label="關閉" data-close><svg class="i" aria-hidden="true"><use href="#close"/></svg></button>
+  <h2 id="contact-title">聯絡我</h2>
+  <p>想聊資料、AI 或邀請演講，歡迎透過 LinkedIn 傳訊息給我。想聊倫敦生活，可以來 Threads 找我。</p>
+  <div class="contacts"><a class="social contact" href="https://uk.linkedin.com/in/kuangdavid1" aria-label="LinkedIn · David Kuang" title="LinkedIn · David Kuang" rel="me noopener noreferrer" target="_blank"><svg class="i" aria-hidden="true"><use href="#linkedin"/></svg><strong>LinkedIn</strong><span>David Kuang</span></a><a class="social contact" href="https://github.com/kuangdavid" aria-label="GitHub · @kuangdavid" title="GitHub · @kuangdavid" rel="me noopener noreferrer" target="_blank"><svg class="i" aria-hidden="true"><use href="#github"/></svg><strong>GitHub</strong><span>@kuangdavid</span></a><a class="social contact" href="https://www.threads.com/@iamdk.explore" aria-label="Threads · @iamdk.explore" title="Threads · @iamdk.explore" rel="me noopener noreferrer" target="_blank"><svg class="i" aria-hidden="true"><use href="#threads"/></svg><strong>Threads</strong><span>@iamdk.explore</span></a><a class="social contact" href="https://iamdkexplore.substack.com/" aria-label="Substack · DK in London" title="Substack · DK in London" rel="me noopener noreferrer" target="_blank"><svg class="i" aria-hidden="true"><use href="#substack"/></svg><strong>Substack</strong><span>DK in London</span></a></div>
+</div></dialog>
+</body>
+</html>
